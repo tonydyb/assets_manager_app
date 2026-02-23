@@ -1,0 +1,14 @@
+{
+  "packages": [
+    "flutter@latest"
+  ],
+  "env": {
+    "ANDROID_HOME":     "$HOME/Library/Android/Sdk",
+    "ANDROID_SDK_ROOT": "$HOME/Library/Android/Sdk",
+    "DEVELOPER_DIR":    "/Applications/Xcode.app/Contents/Developer",
+    "SDKROOT":          "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+    "CC":               "/usr/bin/clang",
+    "CXX":              "/usr/bin/clang++",
+    "PATH":             "/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
+  }
+}
